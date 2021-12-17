@@ -1,0 +1,1 @@
+Welcome to the bustrackermap wiki! I used mapbox.com to complete this project. I was able to request my own API key and used it to get the map of Boulder Colorado. I added bus stop lat/lag coordinates for 3 bus stops in Boulder, I would like to add more at a later time.
